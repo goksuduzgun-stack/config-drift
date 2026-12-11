@@ -1,0 +1,5 @@
+{
+  "features": { "reports": false, "search": true },
+  "service": { "replicas": 2, "timeout": 30 },
+  "build": { "revision": "example-a" }
+}

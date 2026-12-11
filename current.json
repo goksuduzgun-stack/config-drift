@@ -1,0 +1,5 @@
+{
+  "features": { "reports": true, "search": true },
+  "service": { "replicas": 3, "timeout": 30, "region": "eu-central" },
+  "build": { "revision": "example-b" }
+}
